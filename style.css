@@ -1,0 +1,114 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --submit: hsl(223, 87%, 63%);
+  --email-border: hsl(223, 100%, 88%);
+  --error: hsl(354, 100%, 66%);
+  --starth1: hsl(0, 0%, 59%);
+  --endh1: hsl(209, 33%, 12%);
+}
+
+@font-face {
+  font-family: Libre_Franklin;
+  src: url(Libre_Franklin/LibreFranklin-Light.ttf);
+}
+
+body {
+  font-family: Libre_Franklin;
+}
+
+.Whole {
+  margin: 2rem auto;
+}
+
+.head {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.headings {
+  line-height: 2rem;
+}
+
+.headings h1 span {
+  font-weight: 300;
+  font-family: Libre_Franklin;
+  color: var(--starth1);
+}
+
+.headings h2 {
+  text-align: center;
+  font-weight: 300;
+}
+
+#forms {
+  margin: 1rem;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.email input {
+  border: var(--email-border) solid 1px;
+  border-radius: 1rem;
+  width: 250px;
+  padding: 10px 5px;
+}
+
+.submit {
+  background-color: var(--submit);
+  color: aliceblue;
+  text-align: center;
+  border-radius: 1rem;
+  width: 150px;
+  padding: 10px 5px;
+  border: none;
+}
+
+/* Make email bordeer turn red tooo when error */
+.error {
+  color: red;
+  font-size: 0.9rem;
+  margin-top: 5px;
+}
+
+.dash {
+  display: flex;
+  justify-content: center;
+}
+
+.dash img {
+  width: 100%;
+  max-width: 400px;
+  margin: 40px;
+}
+
+.foot {
+  margin: 20px;
+}
+.foot-img {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.foot-img img {
+  width: 20px;
+}
+
+.real-foot {
+  margin: 20px;
+  text-align: center;
+}
+
+.real-foot p {
+  font-weight: 300;
+  color: var(--starth1);
+}
